@@ -37,7 +37,7 @@ export default function Navbar() {
             Book a Table
           </button>
           <Link to="/pos" className="border border-primary text-primary px-5 py-2 rounded-full text-sm font-medium hover:bg-primary hover:text-primary-foreground transition-colors">
-            Staff POS
+            LOGIN
           </Link>
         </div>
 
@@ -59,7 +59,7 @@ export default function Navbar() {
                 Book a Table
               </button>
               <Link to="/pos" onClick={() => setOpen(false)} className="block w-full border border-primary text-primary px-5 py-2 rounded-full text-sm font-medium text-center">
-                Staff POS
+                LOGIN
               </Link>
             </div>
           </motion.div>
